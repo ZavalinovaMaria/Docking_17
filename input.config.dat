@@ -1,0 +1,1 @@
+{"systype":null,"dimensions":["83","83","83","90.0","90.0","90.0"],"input":["amber"],"forcefield":{"type":"amber","files":["leaprc.protein.ff19SB","leaprc.gaff2","leaprc.water.opc"],"custom":[["amber\/ligand\/d\/D.frcmod","parm"],["amber\/ligand\/d\/D.prep","prep"]],"wtype":"OPC","itype":"12-6"},"hmr":1}

@@ -1,0 +1,30 @@
+Warning: improper angle is close to 90 degree 17lastT 0
+Warning: 4 position has deoxylation
+Warning: 7 position has deoxylation
+remained_group set([4, 7])
+Warning: unrecognized chemod in NE5AC: 0 5549 O
+k:  5549 index: 7 sg:  [5556, 5554, 5549, 5551]
+Warning: unrecognized chemod in NE5AC: 0 5551 C
+k:  5551 index: 7 sg:  [5556, 5554, 5549, 5551]
+Warning: unrecognized chemod in NE5AC: 0 5554 C
+k:  5554 index: 7 sg:  [5556, 5554, 5549, 5551]
+Warning: unrecognized chemod in NE5AC: 0 5556 C
+k:  5556 index: 7 sg:  [5556, 5554, 5549, 5551]
+Warning: unrecognized chemod in NE5AC: 0 5561 N
+k:  5561 index: 4 sg:  [5561, 5562, 5564, 5563]
+Warning: unrecognized chemod in NE5AC: 0 5562 C
+k:  5562 index: 4 sg:  [5561, 5562, 5564, 5563]
+Warning: unrecognized chemod in NE5AC: 0 5563 N
+k:  5563 index: 4 sg:  [5561, 5562, 5564, 5563]
+Warning: unrecognized chemod in NE5AC: 0 5564 N
+k:  5564 index: 4 sg:  [5561, 5562, 5564, 5563]
+SIA is the modified as a drug
+EXCLUDED: 17lastT B 0 pyranose.py
+Warning: improper angle is close to 90 degree 17lastT 0
+Warning: 4 position has deoxylation
+Warning: 7 position has deoxylation
+remained_group set([4, 7])
+SIA is the modified as a drug
+EXCLUDED: 17lastT B 0 pyranose.py
+[]
+

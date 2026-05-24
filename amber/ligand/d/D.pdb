@@ -1,0 +1,103 @@
+ATOM      1  C1  D       0       9.700  -0.387  -8.723  1.00  0.00      HETA C
+ATOM      2  O1  D       0      10.387   0.828  -9.034  1.00  0.00      HETA O
+ATOM      3  C2  D       0       8.424  -0.157  -7.869  1.00  0.00      HETA C
+ATOM      4  C3  D       0      11.563   1.082  -8.271  1.00  0.00      HETA C
+ATOM      5  C4  D       0       7.808   1.240  -8.074  1.00  0.00      HETA C
+ATOM      6  O2  D       0       8.682  -0.342  -6.492  1.00  0.00      HETA O
+ATOM      7  C5  D       0      11.311   1.235  -6.765  1.00  0.00      HETA C
+ATOM      8  O3  D       0       6.400   1.182  -8.021  1.00  0.00      HETA O
+ATOM      9  C6  D       0      12.505   1.863  -6.058  1.00  0.00      HETA C
+ATOM     10  N1  D       0       8.278   0.584 -11.364  1.00  0.00      HETA N
+ATOM     11  C7  D       0       7.265   1.452 -11.474  1.00  0.00      HETA C
+ATOM     12  C8  D       0       7.627   2.872 -11.887  1.00  0.00      HETA C
+ATOM     13  O4  D       0       6.096   1.154 -11.242  1.00  0.00      HETA O
+ATOM     14  N2  D       0       6.386  -1.759 -12.112  1.00  0.00      HETA N
+ATOM     15  C9  D       0       5.805  -1.493 -13.328  1.00  0.00      HETA C
+ATOM     16  N3  D       0       4.811  -0.716 -13.406  1.00  0.00      HETA N
+ATOM     17  N4  D       0       6.317  -2.132 -14.429  1.00  0.00      HETA N
+ATOM     18  C10 D       0       9.254  -4.866 -10.175  1.00  0.00      HETA C
+ATOM     19  O5  D       0      10.025  -5.029  -9.101  1.00  0.00      HETA O
+ATOM     20  O6  D       0       8.911  -5.859 -10.788  1.00  0.00      HETA O
+ATOM     21  C11 D       0       9.411  -1.165 -10.031  1.00  0.00      HETA C
+ATOM     22  C12 D       0       8.136  -0.761 -10.811  1.00  0.00      HETA C
+ATOM     23  O7  D       0       9.256  -2.540  -9.626  1.00  0.00      HETA O
+ATOM     24  C13 D       0       7.844  -1.733 -11.988  1.00  0.00      HETA C
+ATOM     25  C14 D       0       8.886  -3.506 -10.531  1.00  0.00      HETA C
+ATOM     26  C15 D       0       8.227  -3.156 -11.655  1.00  0.00      HETA C
+ATOM     27  H1  D       0      10.390  -1.051  -8.144  1.00  0.00      HETA H
+ATOM     28  H2  D       0       7.709  -0.964  -8.129  1.00  0.00      HETA H
+ATOM     29  H3  D       0      12.027   2.017  -8.649  1.00  0.00      HETA H
+ATOM     30  H4  D       0      12.280   0.244  -8.413  1.00  0.00      HETA H
+ATOM     31  H5  D       0       8.117   1.691  -9.029  1.00  0.00      HETA H
+ATOM     32  H6  D       0       8.186   1.939  -7.299  1.00  0.00      HETA H
+ATOM     33  H7  D       0       7.804  -0.616  -6.189  1.00  0.00      HETA H
+ATOM     34  H8  D       0      11.129   0.222  -6.335  1.00  0.00      HETA H
+ATOM     35  H9  D       0      10.402   1.852  -6.589  1.00  0.00      HETA H
+ATOM     36  H10 D       0       6.145   0.495  -7.377  1.00  0.00      HETA H
+ATOM     37  H11 D       0      12.613   2.923  -6.364  1.00  0.00      HETA H
+ATOM     38  H12 D       0      13.436   1.303  -6.291  1.00  0.00      HETA H
+ATOM     39  H13 D       0      12.354   1.834  -4.958  1.00  0.00      HETA H
+ATOM     40  H14 D       0       9.216   0.896 -11.448  1.00  0.00      HETA H
+ATOM     41  H15 D       0       7.754   2.921 -12.986  1.00  0.00      HETA H
+ATOM     42  H16 D       0       8.557   3.181 -11.369  1.00  0.00      HETA H
+ATOM     43  H17 D       0       6.802   3.544 -11.568  1.00  0.00      HETA H
+ATOM     44  H18 D       0       5.915  -1.055 -11.533  1.00  0.00      HETA H
+ATOM     45  H19 D       0       4.599  -0.622 -14.378  1.00  0.00      HETA H
+ATOM     46  H20 D       0       6.902  -2.880 -14.070  1.00  0.00      HETA H
+ATOM     47  H21 D       0       6.897  -1.460 -14.914  1.00  0.00      HETA H
+ATOM     48  H22 D       0      10.304  -1.098 -10.689  1.00  0.00      HETA H
+ATOM     49  H23 D       0       7.283  -0.790 -10.095  1.00  0.00      HETA H
+ATOM     50  H24 D       0       8.385  -1.374 -12.888  1.00  0.00      HETA H
+ATOM     51  H25 D       0       7.942  -3.901 -12.390  1.00  0.00      HETA H
+TER
+CONECT    1    2    3   21   27
+CONECT    2    1    4
+CONECT    3    5    1    6   28
+CONECT    4    2    7   29   30
+CONECT    5    3    8   31   32
+CONECT    6    3   33
+CONECT    7    4    9   34   35
+CONECT    8    5   36
+CONECT    9    7   37   38   39
+CONECT   10   11   22   40
+CONECT   11   10   12   13
+CONECT   12   11   41   42   43
+CONECT   13   11
+CONECT   14   15   24   44
+CONECT   15   14   16   17
+CONECT   16   15   45
+CONECT   17   15   46   47
+CONECT   18   25   19   20
+CONECT   19   18
+CONECT   20   18
+CONECT   21    1   22   23   48
+CONECT   22   21   10   24   49
+CONECT   23   21   25
+CONECT   24   22   14   26   50
+CONECT   25   18   23   26
+CONECT   26   24   25   51
+CONECT   27    1
+CONECT   28    3
+CONECT   29    4
+CONECT   30    4
+CONECT   31    5
+CONECT   32    5
+CONECT   33    6
+CONECT   34    7
+CONECT   35    7
+CONECT   36    8
+CONECT   37    9
+CONECT   38    9
+CONECT   39    9
+CONECT   40   10
+CONECT   41   12
+CONECT   42   12
+CONECT   43   12
+CONECT   44   14
+CONECT   45   16
+CONECT   46   17
+CONECT   47   17
+CONECT   48   21
+CONECT   49   22
+CONECT   50   24
+CONECT   51   26

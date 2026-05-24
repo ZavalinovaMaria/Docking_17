@@ -1,0 +1,14 @@
+Input file for running PB and GB
+&general
+  endframe=10, interval=1,
+  strip_mask= :WAT:Cl-:CIO:Cs+:IB:K+:Li+:MG2:Na+:Rb+,
+  ligand_mask= :D,
+  receptor_mask= !(:WAT,Cl-,CIO,Cs+,IB,K+,Li+,MG2,Na+,Rb+,D)
+#
+/
+&gb
+ igb=5, saltcon=0.150,
+/
+&pb
+ istrng=0.150, inp=2, radiopt=0, prbrad=1.4,
+/
