@@ -1,0 +1,20 @@
+Warning: improper angle is close to 90 degree znm1 0
+Warning: 4 position has deoxylation
+remained_group set([4])
+Warning: unrecognized chemod in NE5AC: 0 5558 N
+k:  5558 index: 4 sg:  [5560, 5561, 5559, 5558]
+Warning: unrecognized chemod in NE5AC: 0 5559 C
+k:  5559 index: 4 sg:  [5560, 5561, 5559, 5558]
+Warning: unrecognized chemod in NE5AC: 0 5560 N
+k:  5560 index: 4 sg:  [5560, 5561, 5559, 5558]
+Warning: unrecognized chemod in NE5AC: 0 5561 N
+k:  5561 index: 4 sg:  [5560, 5561, 5559, 5558]
+SIA is the modified as a drug
+EXCLUDED: znm1 B 0 pyranose.py
+Warning: improper angle is close to 90 degree znm1 0
+Warning: 4 position has deoxylation
+remained_group set([4])
+SIA is the modified as a drug
+EXCLUDED: znm1 B 0 pyranose.py
+[]
+
